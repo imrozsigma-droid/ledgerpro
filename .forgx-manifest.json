@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "tool": "forgx",
+  "project": "ledgerpro",
+  "generatedAt": "2026-07-31T15:48:09.186Z",
+  "files": {
+    "migrations/002_create_tables.sql": {
+      "sha256": "d23383eb546f0f9b20b05e4d4d1c838f7fda452046e525b369f875d596e284e5",
+      "policy": "always-overwrite"
+    },
+    "src/routes/accountRoutes.js": {
+      "sha256": "f556b51478a134782bba322f41857dc5a40f839df7b0912790a409bae22ae04f",
+      "policy": "hash-protect"
+    },
+    "src/routes/customerRoutes.js": {
+      "sha256": "f1091a149d4caa1f3174792af32030cbfd6d01f16ed516cb2a5c5692cfc9c7b4",
+      "policy": "hash-protect"
+    },
+    "src/routes/expenseRoutes.js": {
+      "sha256": "0969c9a7a94a45523ee7890cfdf71f71e46f1274cc11e25f24b6d6468c96f272",
+      "policy": "hash-protect"
+    },
+    "src/routes/invoiceRoutes.js": {
+      "sha256": "e34612812a933da98673947a73bcc31767d18cf2c8ae8cef964a08d9d1a02c58",
+      "policy": "hash-protect"
+    },
+    "src/routes/paymentRoutes.js": {
+      "sha256": "a376cd3b480ceb5ea32c19fc89455af2b12347b2686ea0faf43d4d7002d3629b",
+      "policy": "hash-protect"
+    },
+    "src/routes/transactionRoutes.js": {
+      "sha256": "c653f3264459a0938284ff30161e46491d198cf09ce8e3fd8a38d054bbe1ac01",
+      "policy": "hash-protect"
+    },
+    "src/db/pgErrors.js": {
+      "sha256": "0fd1d65858e016f9817bc9e6759ecb5116eaf8b9f7f1982742a01d12fb4bfed6",
+      "policy": "hash-protect"
+    },
+    "package.json": {
+      "sha256": "e41c329d69a044aa7ac9574a82b76439d888c16f8d0c0944fcaffabcec536a92",
+      "policy": "always-overwrite"
+    },
+    ".gitignore": {
+      "sha256": "37b7ddd606b9bb00ed89593899e04094647b2734397e7a02405c198341ca906d",
+      "policy": "hash-protect"
+    },
+    ".env.example": {
+      "sha256": "afdefb589808cc5da001fc3b1ea4a2002e479b3a21dcf0a44a6e866afe10fd03",
+      "policy": "hash-protect"
+    },
+    ".env": {
+      "sha256": "16e8d73a10140d1cfda6cc403a116a7c0ac2426d74927159f5b7540f7b67b01a",
+      "policy": "write-once"
+    },
+    "Dockerfile": {
+      "sha256": "00ebace1c634478949456206ca201a0b3f062c4e063f1f4d1e670ab8857d44db",
+      "policy": "hash-protect"
+    },
+    ".dockerignore": {
+      "sha256": "711ddb2cf75edb572844d532f18eb3d7f88b42084c1d183e23d3e197fdab63fb",
+      "policy": "hash-protect"
+    },
+    "scripts/test.js": {
+      "sha256": "c1e290b64e65fb92fb38677cf8ef424bb234b1b8e73628a63f326aeccead8877",
+      "policy": "hash-protect"
+    },
+    "docker-compose.yml": {
+      "sha256": "522d46f37820b5f6406a07e1e2f08bd7f039966940b93ac027424fbb2c2f14b1",
+      "policy": "hash-protect"
+    },
+    "src/db/pg.js": {
+      "sha256": "f4d4943d3b681fb195716880c9f0638c2bbece58a6664cba2b52e0eb51c31088",
+      "policy": "hash-protect"
+    },
+    "scripts/migrate.js": {
+      "sha256": "1ca681b58ee52a5bfa7d445390862111c4aa5ac758b5e7afdd31ed8b1e2c5bec",
+      "policy": "hash-protect"
+    },
+    "README.md": {
+      "sha256": "cc4776f16fef02b1b491c5426bbd3706c302f2125b4d3ac4cdd1c710338bb1e6",
+      "policy": "hash-protect"
+    },
+    "migrations/001_create_users.sql": {
+      "sha256": "447133c7a86a0f9993533f2bebfff6e688789c6425608acd516a23b95b1a26ab",
+      "policy": "always-overwrite"
+    },
+    "src/services/authService.js": {
+      "sha256": "30834b519b22bfe4b27b3091b6aa76be8b1c5a373dd01301a0372d6a0c5dd144",
+      "policy": "hash-protect"
+    },
+    "src/middleware/authMiddleware.js": {
+      "sha256": "6025a10e8f045ae1bccba6796ca1da7a447e1e2e77a362281a62e0f4a6f553e6",
+      "policy": "hash-protect"
+    },
+    "src/middleware/sanitizer.js": {
+      "sha256": "da55f34743345bed07d4836cfd793e6b720ff0f7c0390060b05b6eab40ece366",
+      "policy": "hash-protect"
+    },
+    "src/routes/authRoutes.js": {
+      "sha256": "e9962bf18944b9e446f0094eac0334c346d4f7f832cff57c0de937d7f0af4a89",
+      "policy": "hash-protect"
+    },
+    "src/server.js": {
+      "sha256": "47bf7ec58b2d0ba12d18dd37efa9537a9ddf74fc4d200ab5cbe38a44110359f0",
+      "policy": "hash-protect"
+    },
+    "migrations/006_indexes.sql": {
+      "sha256": "8f0352ad105c6399c8407c313cbd931d96c151dbd5912a8ef38a3d9353d6a433",
+      "policy": "always-overwrite"
+    },
+    "src/utils/logger.js": {
+      "sha256": "1825efe795b552e94440326a9b44eaeb5f46d499345579295decd1345633c0bd",
+      "policy": "hash-protect"
+    },
+    "src/middleware/requestLogger.js": {
+      "sha256": "43e21cc759161ac7870b82f7e87d8feb376e4b2fde0dc7c79b919e9eabc15c0c",
+      "policy": "hash-protect"
+    },
+    "src/db/poolConfig.js": {
+      "sha256": "e070fb61e624f2e71912467a6120b929ba48251a02d12ec9a168c2f43143ee45",
+      "policy": "hash-protect"
+    },
+    "src/db/transaction.js": {
+      "sha256": "23f27ed63964839c2d075eed41afff21684c569e469ffb124d07faa0b683ae24",
+      "policy": "hash-protect"
+    },
+    "src/errors/AppError.js": {
+      "sha256": "190f79ae571cb2e3d2bc5810b4bd53497120936376b018c659eb4e709e020111",
+      "policy": "hash-protect"
+    },
+    "src/validation/accountValidation.js": {
+      "sha256": "f8480c1a18b42349c8e56e0707e9edf92dfb0e0f68e69691f395cb726ecf418e",
+      "policy": "hash-protect"
+    },
+    "src/validation/customerValidation.js": {
+      "sha256": "0810b1b81b9ffb5acafa34ffadabf5b41628010f9c66d8195c54757f6ff97353",
+      "policy": "hash-protect"
+    },
+    "src/validation/expenseValidation.js": {
+      "sha256": "f02287b16864c8c425193b7e2a469ca52f440ed23b71ba6008cd1fc53fa5c1e3",
+      "policy": "hash-protect"
+    },
+    "src/validation/invoiceValidation.js": {
+      "sha256": "8e7c8f8e3210f2f54b29a2933ddfdb1dbcd41ce85cddebae9783fa8461f58a1b",
+      "policy": "hash-protect"
+    },
+    "src/validation/paymentValidation.js": {
+      "sha256": "5350691549e53d5b36509968ed262547ec4a497daf7701afbae827c436e01bdf",
+      "policy": "hash-protect"
+    },
+    "src/validation/transactionValidation.js": {
+      "sha256": "04902c83dc60081040bd5dd2f01cf2e5a65ee4a3f8c713650d14088979bec26c",
+      "policy": "hash-protect"
+    },
+    "src/middleware/errorMiddleware.js": {
+      "sha256": "061bfe4ce5b984341180218616c61655d5b51b55ffe976538a470d55336f058a",
+      "policy": "hash-protect"
+    },
+    "docs/errors.md": {
+      "sha256": "02b93a057af1fc6551a8cc738cac723e936cc39e3a66b381c1bf85dcb84da787",
+      "policy": "hash-protect"
+    },
+    "src/routes/health.js": {
+      "sha256": "6c109dd2475bc8db597736637f18c9aed8fa2b528b03ef7ca0f38feb97d58a02",
+      "policy": "hash-protect"
+    },
+    "src/email/emailService.js": {
+      "sha256": "1f7ca744d924fb13f29dee59f32564f6b5fe3bd9dc5b45fec1af18fd378196ec",
+      "policy": "hash-protect"
+    },
+    "src/cron/cronService.js": {
+      "sha256": "6041a7ac51764f4e27c7aba80a81c50446b03eb8cf1187e07514119625ef6ca6",
+      "policy": "hash-protect"
+    },
+    "src/cron/cleanupJobs.js": {
+      "sha256": "3b287292d2d601de13b5387b7255df9b60935b86ffe47ce5030aeac1210c8a93",
+      "policy": "hash-protect"
+    },
+    "src/cron/reminderJobs.js": {
+      "sha256": "4e80d4220a3a566013c6205e37cfe11f1f9939ca253f8ac61cf66feac0ceab19",
+      "policy": "hash-protect"
+    },
+    "src/cron/cronRoutes.js": {
+      "sha256": "9422120963a565eb8e2effc48b775a3d3f657217a45fa47b000cacc488bdc6db",
+      "policy": "hash-protect"
+    },
+    "src/audit/auditService.js": {
+      "sha256": "44a3266ec4b78cc192e984de794ece1ec0b0bcb8af7b373985853f4eae2ac08c",
+      "policy": "hash-protect"
+    },
+    "src/audit/auditMiddleware.js": {
+      "sha256": "99d29f7cc4f63caa0c968fb29c9b1d22c6ab31a6d3980df7f3bda6506f01b310",
+      "policy": "hash-protect"
+    },
+    "src/audit/auditRoutes.js": {
+      "sha256": "4b0c25f5628d5c3054a4faccebd8f1a5154cafac7bc8fee1ea2b6b8aa2df4db1",
+      "policy": "hash-protect"
+    },
+    "migrations/007_audit_logs.sql": {
+      "sha256": "7640e4a68216bc0e3f8bc69ec9391edb1fdad09b8259f4c0cdfe8dd28cbd18e0",
+      "policy": "always-overwrite"
+    },
+    "src/hooks/_account.rules.js": {
+      "sha256": "7bac8775a262b3ea13d013c87b0c01a7f7cd574a7378bbd6d3929d70b8170deb",
+      "policy": "always-overwrite"
+    },
+    "src/businessLogic/ledgerService.js": {
+      "sha256": "92cf143c491b0aa1643e654bd5cc9a73a675cd4b518af506af1b0d2f8dcf83b9",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/ledgerRoutes.js": {
+      "sha256": "598c60f2f205df1790969284b2acf101beabb8d01cb2b5b8d8f1a796fe6e15c0",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/approvalService.js": {
+      "sha256": "55932491a84d4f23d0e793c717a56538737661435ab863cd485fa37d8573b7e0",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/approvalRoutes.js": {
+      "sha256": "884c0dac1f5ab1ae5c1f9a6fd53bc976bff4ed87957d8869cc173a8eff4cf713",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/sequentialrefService.js": {
+      "sha256": "353bf47abfae0ebb0bbd2bd7f0920d7a269089042b6630d8cb3f91a66d291eff",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/exportService.js": {
+      "sha256": "fa1b65bd13d5ee0735619fb453c6589dcf8dfe7ebf4b96eb1e20d3234242c28f",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/exportRoutes.js": {
+      "sha256": "6526503750b5e0001cd46a6248626145504a3ba69ea52d304c0bbfcbe5cec93c",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/multiCurrencyService.js": {
+      "sha256": "3d4243293de25a3b197dd8619909c5474649d3b7500034c2ad8bab00be80bfd2",
+      "policy": "hash-protect"
+    },
+    "src/businessLogic/multicurrencyRoutes.js": {
+      "sha256": "1fe04611ab5602ee31ac731fca4c12ec6a66d6396c522301962affc5ef54efdc",
+      "policy": "hash-protect"
+    },
+    "migrations/005_business_logic.sql": {
+      "sha256": "3607f866c929df768009b4dc0d39d8fe9e9e731440bce194019b344ad0693d8a",
+      "policy": "always-overwrite"
+    },
+    "src/businessLogic/index.js": {
+      "sha256": "821ed65ea398d44c0786915c969c42f325a953a661b5bf828980b783fb13a04c",
+      "policy": "hash-protect"
+    },
+    "src/services/drive.service.js": {
+      "sha256": "32678fba296e61efd08c74871dac7196122f80c8a4e70583fbe6b800f876e0ea",
+      "policy": "hash-protect"
+    },
+    "src/routes/drive.routes.js": {
+      "sha256": "29c157263371075257ef41d7a81aef5cb973015700d5fc7522ad6a8116e1736b",
+      "policy": "hash-protect"
+    },
+    "src/services/sheets.service.js": {
+      "sha256": "b2fd815135af74feecdef9ad03896ea0b844c937817a444161c824604c8b35d3",
+      "policy": "hash-protect"
+    },
+    "src/routes/sheets.routes.js": {
+      "sha256": "6f54bb6d2247e7c10b3444df6d8b95a628dd8773bccdd5e5ddb146364089926d",
+      "policy": "hash-protect"
+    },
+    "src/integrations/index.js": {
+      "sha256": "86beb17838cd71cc6928d0080ffca0d45571edb70983054ea59dc1cda52811cc",
+      "policy": "hash-protect"
+    },
+    "src/hooks/_runtime.js": {
+      "sha256": "3bccb2ce8a98ffcf5d9dfc07e7571eef94bc5c08ff89c2683b810c1069fe4f0c",
+      "policy": "always-overwrite"
+    },
+    "src/hooks/account.js": {
+      "sha256": "2be31bfc3e4662ed45dd84f902d697a7b634214c0cf2beed61a164e68f302a63",
+      "policy": "write-once"
+    },
+    "src/hooks/customer.js": {
+      "sha256": "03fddd01e707782b93db36e35bc69573a15c335bf7a4669d45a7bced4c3c5e2e",
+      "policy": "write-once"
+    },
+    "src/hooks/expense.js": {
+      "sha256": "b4b24b83a9b9c3dc1fa204552ed97ea714f2e991a6a99531a6b2e3b76ffe9e22",
+      "policy": "write-once"
+    },
+    "src/hooks/invoice.js": {
+      "sha256": "6f090812565c757e7adf368d62e09b6ec0670955ed0213b88f7e2bf092db2ca4",
+      "policy": "write-once"
+    },
+    "src/hooks/payment.js": {
+      "sha256": "971c21300e15994ab95e8d91408d51ea495e273d0c29d168ca8ae1d930f13917",
+      "policy": "write-once"
+    },
+    "src/hooks/transaction.js": {
+      "sha256": "6f613e760b5416c7978c9c93be3bce5881181cd24d7833a4a72e369d37155114",
+      "policy": "write-once"
+    },
+    "src/events/dispatcher.js": {
+      "sha256": "20045e743e0b6e9c736e3bf393d14dedc3923620e8b8876e6ee9786da5c80fc4",
+      "policy": "hash-protect"
+    },
+    "src/events/notifySubscribers.js": {
+      "sha256": "1b4e03974d3c016a930b95e785903052bf627db2a7449646260ecc3c30b265ce",
+      "policy": "hash-protect"
+    },
+    "src/events/index.js": {
+      "sha256": "809fd9869b9ae8b38b00adced9e7082d5296c7859724ff13aaa1ca66c9a5de16",
+      "policy": "hash-protect"
+    },
+    "src/events/sheetsSubscribers.js": {
+      "sha256": "7600bf691e50c6ff20584bc7af9e1134aa8991cdc6ed23c43bffe71318fb609d",
+      "policy": "hash-protect"
+    },
+    "QUALITY_REPORT.md": {
+      "sha256": "b446cbf66ad5cc2ffdc2f6105fbea1daaea619e2c8c78a47f1adc71aff93377e",
+      "policy": "hash-protect"
+    },
+    "CUSTOMIZING.md": {
+      "sha256": "56827bb3fd59e99b7d0a82de3492f92726f025a59285daf6295ec6de0385353e",
+      "policy": "hash-protect"
+    },
+    "migrations/990_forgx_column_additions.sql": {
+      "sha256": "05052c9caee484d07b1b4da52d22157ce120718d001f5c569a8d321f6894f0b4",
+      "policy": "always-overwrite"
+    },
+    ".forgx-schema.base.json": {
+      "sha256": "a035c4c3204225307326067a7aa11aef05d60a69373ab5911e0eb912badc1bb0",
+      "policy": "write-once"
+    }
+  }
+}
