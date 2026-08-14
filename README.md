@@ -29,7 +29,7 @@ in the same file.
 | Multi-tenant | Yes (tenant_id isolation) |
 | Docs | API reference, guides, diagrams |
 
-## ⚡ Quickstart (5 minutes)
+## Quickstart (5 minutes)
 
 ### Prerequisites
 
@@ -77,20 +77,20 @@ This creates all tables, RLS policies, and indexes in your Supabase database.
 npm start
 ```
 
-Your API is now running at `http://localhost:3000` 🎉
+Your API is now running at `http://localhost:3000`
 
-## 📋 Entities
+## Entities
 
 ### Account
 
 | Field | Type | Required |
 |-------|------|----------|
-| name | string | ✅ |
-| account_type | number | ❌ |
-| currency | string | ❌ |
-| current_balance | decimal | ❌ |
-| user_id | uuid | ❌ |
-| metadata | jsonb | ❌ |
+| name | string | yes |
+| account_type | number | no |
+| currency | string | no |
+| current_balance | decimal | no |
+| user_id | uuid | no |
+| metadata | jsonb | no |
 
 **States:** active → archived
 
@@ -101,38 +101,38 @@ Your API is now running at `http://localhost:3000` 🎉
 
 | Field | Type | Required |
 |-------|------|----------|
-| name | string | ✅ |
-| email | string | ✅ |
-| tax_id | uuid | ❌ |
-| billing_address | string | ❌ |
-| phone | text | ❌ |
-| company | text | ❌ |
-| avatar_url | text | ❌ |
-| lifetime_value | text | ❌ |
-| last_contacted_at | timestamp | ❌ |
-| notes | text | ❌ |
-| metadata | jsonb | ❌ |
+| name | string | yes |
+| email | string | yes |
+| tax_id | uuid | no |
+| billing_address | string | no |
+| phone | text | no |
+| company | text | no |
+| avatar_url | text | no |
+| lifetime_value | text | no |
+| last_contacted_at | timestamp | no |
+| notes | text | no |
+| metadata | jsonb | no |
 
 ### Expense
 
 | Field | Type | Required |
 |-------|------|----------|
-| description | text | ❌ |
-| category | string | ❌ |
-| vendor | string | ❌ |
-| amount | decimal | ❌ |
-| currency | string | ❌ |
-| expense_date | datetime | ❌ |
-| receipt_key | string | ❌ |
-| submitted_by | string | ❌ |
-| title | text | ❌ |
-| receipt_url | text | ❌ |
-| approved_by_id | uuid | ❌ |
-| approved_at | timestamp | ❌ |
-| rejected_reason | text | ❌ |
-| metadata | jsonb | ❌ |
-| debit_account_id | uuid | ❌ |
-| credit_account_id | uuid | ❌ |
+| description | text | no |
+| category | string | no |
+| vendor | string | no |
+| amount | decimal | no |
+| currency | string | no |
+| expense_date | datetime | no |
+| receipt_key | string | no |
+| submitted_by | string | no |
+| title | text | no |
+| receipt_url | text | no |
+| approved_by_id | uuid | no |
+| approved_at | timestamp | no |
+| rejected_reason | text | no |
+| metadata | jsonb | no |
+| debit_account_id | uuid | no |
+| credit_account_id | uuid | no |
 
 **States:** submitted → approved → rejected → reimbursed
 
@@ -145,17 +145,17 @@ Your API is now running at `http://localhost:3000` 🎉
 
 | Field | Type | Required |
 |-------|------|----------|
-| customer_id | uuid | ✅ |
-| invoice_number | number | ❌ |
-| amount | decimal | ❌ |
-| currency | string | ❌ |
-| issue_date | datetime | ❌ |
-| due_date | datetime | ❌ |
-| notes | text | ❌ |
-| workspace_id | uuid | ❌ |
-| status | text | ❌ |
-| paid_at | timestamp | ❌ |
-| metadata | jsonb | ❌ |
+| customer_id | uuid | yes |
+| invoice_number | number | no |
+| amount | decimal | no |
+| currency | string | no |
+| issue_date | datetime | no |
+| due_date | datetime | no |
+| notes | text | no |
+| workspace_id | uuid | no |
+| status | text | no |
+| paid_at | timestamp | no |
+| metadata | jsonb | no |
 
 **States:** draft → sent → paid → overdue → void
 
@@ -168,31 +168,31 @@ Your API is now running at `http://localhost:3000` 🎉
 
 | Field | Type | Required |
 |-------|------|----------|
-| invoice_id | uuid | ✅ |
-| amount | decimal | ❌ |
-| currency | string | ❌ |
-| method | string | ❌ |
-| paid_at | datetime | ❌ |
-| reference | string | ❌ |
-| description | text | ❌ |
-| refunded_at | timestamp | ❌ |
-| refund_reason | text | ❌ |
-| metadata | jsonb | ❌ |
+| invoice_id | uuid | yes |
+| amount | decimal | no |
+| currency | string | no |
+| method | string | no |
+| paid_at | datetime | no |
+| reference | string | no |
+| description | text | no |
+| refunded_at | timestamp | no |
+| refund_reason | text | no |
+| metadata | jsonb | no |
 
 ### Transaction
 
 | Field | Type | Required |
 |-------|------|----------|
-| description | text | ❌ |
-| reference | string | ❌ |
-| debit_account_id | uuid | ❌ |
-| credit_account_id | uuid | ❌ |
-| amount | decimal | ❌ |
-| currency | string | ❌ |
-| transaction_date | datetime | ❌ |
-| account_id | uuid | ❌ |
-| type | text | ❌ |
-| metadata | jsonb | ❌ |
+| description | text | no |
+| reference | string | no |
+| debit_account_id | uuid | no |
+| credit_account_id | uuid | no |
+| amount | decimal | no |
+| currency | string | no |
+| transaction_date | datetime | no |
+| account_id | uuid | no |
+| type | text | no |
+| metadata | jsonb | no |
 
 **States:** draft → posted → voided
 
@@ -200,7 +200,7 @@ Your API is now running at `http://localhost:3000` 🎉
 - `posted`: draft → posted (roles: admin)
 - `voided`: posted → voided (roles: admin)
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Account
 
@@ -270,7 +270,7 @@ Valid `action` values for invoice: `sent`, `paid`, `void`.
 
 Valid `action` values for transaction: `posted`, `voided`.
 
-## 🚀 Deploy
+## Deploy
 
 ### Railway
 
@@ -290,10 +290,10 @@ docker compose up -d
 
 Add a `vercel.json` and deploy with `npx vercel`.
 
-## 📖 Full Documentation
+## Full Documentation
 
 See the `docs/` folder for comprehensive guides.
 
 ---
 
-*Generated by Backend Factory*
+*Generated by forgx.dev*
